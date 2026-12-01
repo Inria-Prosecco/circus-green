@@ -18,11 +18,11 @@
         "nixpkgs-hol4": "nixpkgs-hol4"
       },
       "locked": {
-        "lastModified": 1795797507,
-        "narHash": "sha256-jwh/LjhpuHdRNq/i06Xl7/KIIl1TMfh4tDN+6x5LLVg=",
+        "lastModified": 1796113833,
+        "narHash": "sha256-NgR9hmcX+nWYFw8do46t8to8jznPDPCUa4lKPvcZKRA=",
         "owner": "aeneasverif",
         "repo": "aeneas",
-        "rev": "b434e6e83413c88a359dd15a2068885ccc4744c2",
+        "rev": "c5d8af800186a98386e77be1528830d6c98de5f0",
         "type": "github"
       },
       "original": {
@@ -77,11 +77,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1795971956,
-        "narHash": "sha256-TcC+rH9doW87YWNGtM0Ig+Sfl8g5bseTk07bFV6YAuA=",
+        "lastModified": 1796112329,
+        "narHash": "sha256-1QAyLC11j+j4EizjGUhWJLgVqP63f3udLvvWwEc0AP4=",
         "owner": "aeneasverif",
         "repo": "charon",
-        "rev": "fa49ce9e42ce88eb61a89a1e3102103f98b785d3",
+        "rev": "874f0f76b31f4a3d389362b93e53ac387706af72",
         "type": "github"
       },
       "original": {
