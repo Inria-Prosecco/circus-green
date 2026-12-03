@@ -77,11 +77,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1796219144,
-        "narHash": "sha256-ZMaTxmeAcxxk9avvljXRUgAz9FepsPr18jy1jS4JZ3s=",
+        "lastModified": 1796325446,
+        "narHash": "sha256-y9MzzijTPYAlJ9DE+nOxIe0nx/71iCJCv486l/Zkna4=",
         "owner": "aeneasverif",
         "repo": "charon",
-        "rev": "49d0b6ba812f1186843ac7a53be5ee30bf7d2d5d",
+        "rev": "8abad84563ad9edb48f9476f5a55d3ef558f6ffd",
         "type": "github"
       },
       "original": {
@@ -625,11 +625,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796238122,
-        "narHash": "sha256-tv+5Ll+A/DvYDfWdllbAmwQRlhFmzeRg4Hz8EaW3JKQ=",
+        "lastModified": 1796308313,
+        "narHash": "sha256-OPVboIw9xy0n0PnMWGPoNmaUW17TSzqbtTl5rLH6cDE=",
         "owner": "FStarLang",
         "repo": "karamel",
-        "rev": "ba78ac75e32735a87aa9979e375b8da9a5357903",
+        "rev": "b661e7f4e34ce1d28afe89391c275e687afd1e14",
         "type": "github"
       },
       "original": {
