@@ -18,11 +18,11 @@
         "nixpkgs-hol4": "nixpkgs-hol4"
       },
       "locked": {
-        "lastModified": 1796399535,
-        "narHash": "sha256-m+M+yrAJ/iK/6+xNiQpDKppyhngAG1zcWEFdW51ycgo=",
+        "lastModified": 1796665001,
+        "narHash": "sha256-B8W634Fm67+lIwuAOVMLjufGO0lzCFni/04kGQa483g=",
         "owner": "aeneasverif",
         "repo": "aeneas",
-        "rev": "7d2dc3990a5947c7769da8ef5e16c028fc49b592",
+        "rev": "0a8562fa5bf989a4ecfd7d89af51f6b70509142b",
         "type": "github"
       },
       "original": {
@@ -77,11 +77,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1796491364,
-        "narHash": "sha256-5UTpmGmFgsDZyP0LtpBZfgGsGHpuprT27xPMeS3v/xE=",
+        "lastModified": 1796714796,
+        "narHash": "sha256-UUntv1bHDmorDcZmZ6RWM5zz+kHbe+aKlX4KPLE2Sp8=",
         "owner": "aeneasverif",
         "repo": "charon",
-        "rev": "faeac32fe9c78aaf859080b44f2d8c8f6f13dd41",
+        "rev": "0c2bb58d1b0eb71ef2e4d5a79576de4555456436",
         "type": "github"
       },
       "original": {
@@ -208,11 +208,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796204650,
-        "narHash": "sha256-LLuTGXopsE9M+uVcYDnYTwcrXRVNYkBsdm65OcJ68bg=",
+        "lastModified": 1796644610,
+        "narHash": "sha256-14rMUOMLXEVutpa2npu9O8L3HY0BMrH9RSqVOAPT7Gw=",
         "owner": "aeneasverif",
         "repo": "eurydice",
-        "rev": "7680c70df300604d8bcb058ffdcefbe562948c06",
+        "rev": "25e8ae365b04809934443d4bf888144f2cbb447c",
         "type": "github"
       },
       "original": {
