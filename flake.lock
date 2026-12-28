@@ -18,11 +18,11 @@
         "nixpkgs-hol4": "nixpkgs-hol4"
       },
       "locked": {
-        "lastModified": 1798270470,
-        "narHash": "sha256-fysEqMWx04c82YPS4mkpwSMXNmgQoaeJojJDKWhvRoE=",
+        "lastModified": 1798358947,
+        "narHash": "sha256-LeEXxqA5X8Xe54t8egJA4hXFbZyAKWc4Ar1OUGBvu10=",
         "owner": "aeneasverif",
         "repo": "aeneas",
-        "rev": "fc4a884f3fb90ad57580e68a0bf5b9cf423beb1e",
+        "rev": "f06cd91e15348b9f52dd41a932ba96f5c3cfbb95",
         "type": "github"
       },
       "original": {
